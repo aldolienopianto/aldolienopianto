@@ -45,4 +45,4 @@
 ## 🌏 Connect With Me
 
 📧 Email: aldo.l.nopianto@gmail.com  
-💼 LinkedIn: linkedin.com/in/aldo-lie-nopianto-a9829b203/
+💼 LinkedIn: linkedin.com/in/aldolienopianto
